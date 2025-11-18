@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+body{
+    background-color:greenyellow;
+    text-align: center;
+    
+}
+
+header{
+    font-size: 2rem;
+    margin-bottom: 100px;
+}
+
+#inputItem{
+    width:500px;
+    height:50px;
+    border-radius: 10px;
+    outline:none;
+    border:black solid 2px;
+    font-size:1.2rem;
+}
+
+#add-item{
+    height:50px;
+    width:100px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    border:black solid 2px;
+    background-color: yellow;
+    cursor:pointer;
+}
+
+.list-item{
+    background-color: yellow;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:10px;
+    font-size:1.1rem;
+    border-radius:10px;
+    border:red solid 2px;
+    font-weight: bold;
+    margin:10px;
+}
+
+#noteList{
+    margin-top:50px;
+}
+
+.delete-btn{
+    color:white;
+    font-size:1rem;
+    padding:9px;
+    border-radius: 10px;
+    border:black solid 1px;
+    cursor:pointer;
+    background-color: red;
+    font-weight: bold;
+}
+
+
